@@ -1,0 +1,4 @@
+node_modules
+com.cmoss.network-monitor.sdPlugin/bin
+com.cmoss.network-monitor.sdPlugin/logs
+.git

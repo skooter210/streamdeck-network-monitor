@@ -1,0 +1,22 @@
+services:
+  build:
+    build: .
+    volumes:
+      # Mount source for live editing
+      - ./src:/app/src:ro
+      - ./rollup.config.mjs:/app/rollup.config.mjs:ro
+      - ./tsconfig.json:/app/tsconfig.json:ro
+      # Output compiled plugin back to host
+      - ./com.cmoss.network-monitor.sdPlugin/bin:/app/com.cmoss.network-monitor.sdPlugin/bin
+    command: npm run build
+
+  watch:
+    build: .
+    volumes:
+      - ./src:/app/src:ro
+      - ./rollup.config.mjs:/app/rollup.config.mjs:ro
+      - ./tsconfig.json:/app/tsconfig.json:ro
+      - ./com.cmoss.network-monitor.sdPlugin/bin:/app/com.cmoss.network-monitor.sdPlugin/bin
+    command: npx rollup -c -w
+    stdin_open: true
+    tty: true

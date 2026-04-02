@@ -1,0 +1,52 @@
+{
+  "$schema": "https://schemas.elgato.com/streamdeck/plugins/layout.json",
+  "id": "speed",
+  "items": [
+    {
+      "key": "title",
+      "type": "text",
+      "rect": [16, 4, 168, 18],
+      "font": { "size": 12, "weight": 600 },
+      "alignment": "left",
+      "color": "#AAAAAA"
+    },
+    {
+      "key": "dl-speed",
+      "type": "text",
+      "rect": [16, 24, 168, 22],
+      "font": { "size": 16, "weight": 600 },
+      "alignment": "left",
+      "color": "#81C784"
+    },
+    {
+      "key": "dl-bar",
+      "type": "bar",
+      "rect": [16, 46, 168, 8],
+      "value": 0,
+      "subtype": 4,
+      "border_w": 0,
+      "bar_bg_c": "0:#333333,1:#333333",
+      "bar_fill_c": "0:#4CAF50,1:#81C784",
+      "range": { "min": 0, "max": 100 }
+    },
+    {
+      "key": "ul-speed",
+      "type": "text",
+      "rect": [16, 58, 168, 22],
+      "font": { "size": 16, "weight": 600 },
+      "alignment": "left",
+      "color": "#EF9A9A"
+    },
+    {
+      "key": "ul-bar",
+      "type": "bar",
+      "rect": [16, 80, 168, 8],
+      "value": 0,
+      "subtype": 4,
+      "border_w": 0,
+      "bar_bg_c": "0:#333333,1:#333333",
+      "bar_fill_c": "0:#EF5350,1:#EF9A9A",
+      "range": { "min": 0, "max": 100 }
+    }
+  ]
+}

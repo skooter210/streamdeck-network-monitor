@@ -1,0 +1,53 @@
+{
+  "$schema": "https://schemas.elgato.com/streamdeck/plugins/manifest.json",
+  "UUID": "com.cmoss.network-monitor",
+  "Name": "Network Monitor",
+  "Version": "1.0.0.0",
+  "SDKVersion": 2,
+  "Author": "cmoss",
+  "Description": "Real-time network traffic monitor for Stream Deck. Shows download/upload speeds, latency, and session stats. Supports Stream Deck+ dials with LCD touch strip.",
+  "Icon": "imgs/plugin-icon",
+  "CodePath": "bin/plugin.js",
+  "Software": {
+    "MinimumVersion": "6.9"
+  },
+  "OS": [
+    {
+      "Platform": "mac",
+      "MinimumVersion": "13"
+    }
+  ],
+  "Nodejs": {
+    "Version": "20",
+    "Debug": "enabled"
+  },
+  "Category": "Network Monitor",
+  "CategoryIcon": "imgs/category-icon",
+  "Actions": [
+    {
+      "UUID": "com.cmoss.network-monitor.traffic",
+      "Name": "Network Traffic",
+      "Icon": "imgs/action-icon",
+      "Tooltip": "Monitor real-time network traffic. Shows download/upload speeds with support for Stream Deck+ dials.",
+      "Controllers": ["Keypad", "Encoder"],
+      "States": [
+        {
+          "Image": "imgs/action-icon"
+        }
+      ],
+      "Encoder": {
+        "Icon": "imgs/encoder-icon",
+        "layout": "layouts/speed.json",
+        "StackColor": "#4CAF50",
+        "TriggerDescription": {
+          "Rotate": "Switch Interface",
+          "Push": "Toggle View",
+          "Touch": "Cycle Mode",
+          "LongTouch": "Reset Stats"
+        }
+      },
+      "PropertyInspectorPath": "ui/property-inspector.html",
+      "VisibleInActionsList": true
+    }
+  ]
+}

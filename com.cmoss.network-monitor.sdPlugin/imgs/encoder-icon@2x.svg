@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="144" height="144" viewBox="0 0 144 144">
+  <path d="M72 16c-20 0-40 10-52 26l10 10c9-12 24-20 42-20s33 8 42 20l10-10C112 26 92 16 72 16z" fill="rgba(255,255,255,0.35)"/>
+  <path d="M72 44c-14 0-26 6-34 16l10 10c6-8 14-12 24-12s18 4 24 12l10-10c-8-10-20-16-34-16z" fill="rgba(255,255,255,0.65)"/>
+  <circle cx="72" cy="80" r="10" fill="white"/>
+  <text x="44" y="124" fill="#81C784" font-family="Arial,sans-serif" font-size="22" font-weight="bold">&#x2193;</text>
+  <text x="88" y="124" fill="#EF9A9A" font-family="Arial,sans-serif" font-size="22" font-weight="bold">&#x2191;</text>
+</svg>
